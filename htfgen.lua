@@ -30,7 +30,7 @@ for i = min,max do
     -- hexs = string.format("'&#x%s;'", table.concat(hexs,";&#x"))
     hexs = table.concat(hexs,"")
     --print("'&#x"..c[1]..";'", "''", c[2])
-    print(hexs, "''", c[2])
+    print("'" .. hexs or "" .. "'", "''", c[2])
   else
     print("''","''","none")
   end
